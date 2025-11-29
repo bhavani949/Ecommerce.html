@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        margin: 0;
+    }
+
+    body {
+        background-color: yellow;
+    }
+
+    .header {
+        background-color: black;
+        color: azure;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+
+    }
+
+    .header ul {
+        display: flex;
+        gap: 20px;
+        font-size: 15px;
+        list-style: none;
+
+    }
+
+    .header input {
+        padding: 10px;
+        border-radius: 20px;
+
+        width: 400px;
+    }
+
+    .hero {
+        align-items: center;
+        background-color: yellow;
+        justify-items: center;
+        background-size: auto;
+        width: 100%;
+        flex-direction: column;
+    
+    }
+
+    .hello {
+        height: 150px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+        margin: 100px;
+        background-color: white;
+        align-items: center;
+        padding: 10px;
+
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px
+    }
+
+    .container .card {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .container .card  .photo{
+      background-color: white;
+      border-radius: 10px;
+    }
+    .container .card  .photo img{
+        height: 200px;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+    }
+      .container .card  .photo h4, p{
+        margin: 10px;
+      }
+
+    .hi {
+        background-color: white;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        justify-content: center;
+        padding: 20px;
+        width: 600px;
+        border-radius: 10px;
+    }
+    .hi h1{
+        text-align: center;
+    }
+    .hi input{
+        padding: 10px;
+        border-radius: 10px;
+    }
+    .hi textarea{
+           padding: 10px;
+        border-radius: 10px;
+    }
+    .hi button{
+        background-color: orange;
+        padding: 10px 10px;
+        color: white;
+        border: 2px solid yellow;
+        border-radius: 20px;
+    }
+</style>
+
+<body>
+
+    <div class="header">
+        <h3>John Photo</h3>
+        <input placeholder="Search Photos........" />
+        <ul>
+            <li> Home</li>
+            <li> About</li>
+            <li> Gallery</li>
+            <li> Contact</li>
+        </ul>
+    </div>
+    <div class="hero">
+        <br>
+        <br>
+        <h1>Capture Life Through the Lens</h1>
+        <br>
+        <p> partraits,Landascapes,and Emotions Frozen Time</p>
+    </div>
+
+    <div class="hello">
+        <h2>About Me</h2>
+        <p>Hello! I'am John, a creative photographer with 7+ years of experience in nature,people,and candid
+            photographer. My mission is to tell emotional stories through light and lens </p>
+    </div>
+    <div class="container">
+        <h1> Photo Galary</h1>
+        <div class="card">
+            <div class="photo">
+                <img src="moutain.jpg">
+                <h4> sunset drive</h4>
+                <p> golden light over the highway.</p>
+            </div>
+            <div class="photo">
+                <img src="moutain.jpg">
+                <h4> Mountain Hike</h4>
+                <p> Peaceful morning view on a trail.</p>
+            </div>
+            <div class="photo">
+                <img src="moutain.jpg">
+                <h4> Smile in Frame</h4>
+                <p>Capturing a joyful moment </p>
+            </div>
+            <div class="photo">
+                <img src="moutain.jpg">
+                <h4> Nature's Silence</h4>
+                <p> Tranquil lake in the forest.</p>
+            </div>
+            <div class="photo">
+                <img src="moutain.jpg">
+                <h4> Street Vibe</h4>
+                <p> Raw emotions from city corners.</p>
+            </div>
+            <div class="photo">
+                <img src="moutain.jpg">
+                <h4> Golden Hour</h4>
+                <p> Last light before dusk falls.</p>
+            </div>
+        </div>
+        <div class="hi">
+            <h1> Contact Me</h1>
+            <h5> Your Name</h5>
+            <input Placeholder="enter your name" type="text">
+            <h5>Your Email</h5>
+            <input Placeholder="enter the email" type="text">
+            <h5>Your Message</h5>
+            <textarea rows="4" placeholder="Messages"></textarea>
+            <button>Send Message</button>
+        </div>
+        <h5> 2025 John Photography.All rights reserved.</h5>
+
+
+
+</body>
+
+</html>
